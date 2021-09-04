@@ -3,6 +3,8 @@ Welcome to the vue2-foundation-webpack wiki!
 
 
 vscode設定で必ず行うこと
+command + , → html.formatで検索
+
 ## html.format.wrapAttributes
 vscodeのhtml-format設定を下記のように設定しておくとhtml部分が見やすくなる
 ```
